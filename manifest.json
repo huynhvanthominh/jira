@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Jira Cookie Grabber",
+  "version": "1.0",
+  "permissions": [
+    "cookies",
+    "activeTab",
+    "storage",
+    "identity"
+  ],
+  "host_permissions": [
+    "https://*.atlassian.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
